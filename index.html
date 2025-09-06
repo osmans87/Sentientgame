@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Şehir Meydanı</title>
+    <link rel="preload" href="style.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+    <link rel="preload" href="original.png" as="image">
+    <link rel="preload" href="oyunlogosu.png" as="image">
+    <link rel="preload" href="Karma Suture.otf" as="font" type="font/otf" crossorigin>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scene" id="game-scene">
+        <!-- Orijinal görsel arka plan -->
+        <img src="original.png" alt="Şehir Meydanı" class="original-image">
+        
+        <!-- Aydınlanmış Discord binası (gizli başlangıçta) -->
+        <img src="discordlight.png" alt="Discord Aydınlanmış" class="discord-light" id="discord-light">
+        
+        <!-- Aydınlanmış X binası (gizli başlangıçta) -->
+        <img src="xlight.png" alt="X Aydınlanmış" class="x-light" id="x-light">
+        
+        <!-- Aydınlanmış Telegram binası (gizli başlangıçta) -->
+        <img src="originaltglights.png" alt="Telegram Aydınlanmış" class="telegram-light" id="telegram-light">
+        
+        <!-- Aydınlanmış Sentient binası (gizli başlangıçta) -->
+        <img src="sentilight.png" alt="Sentient Aydınlanmış" class="sentient-light" id="sentient-light">
+        
+        <!-- NPC'ler container -->
+        <div class="npcs-container" id="npcs-container"></div>
+        
+        <!-- Oyun başlığı -->
+        <div class="game-title-container">
+            <div class="game-title" id="game-title"></div>
+            <div class="music-toggle" id="music-toggle"></div>
+            <div class="sfx-toggle" id="sfx-toggle"></div>
+            <div class="game-description" id="game-description"></div>
+            <div id="hint-text"></div>
+        </div>
+
+        <!-- ESC ile açılan duraklatma menüsü -->
+        <div class="pause-menu" id="pause-menu">
+            <div id="pm-resume"></div>
+            <div id="pm-music"></div>
+            <div id="pm-sfx"></div>
+        </div>
+        
+        <!-- Sol üst bilgi paneli -->
+        <div class="info-panel">
+
+            <div class="info-item">
+                <div class="pixel-text" id="tiklama-label"></div>
+                <div id="click-count"></div>
+            </div>
+            <div class="info-item">
+                <div class="pixel-text" id="topluluk-label"></div>
+                <div id="community-count"></div>
+            </div>
+        </div>
+        
+        
+        
+        <!-- Tebrik mesajı -->
+        <div class="congratulations" id="congratulations">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div id="final-score"></div>
+
+            <div class="play-again-section">
+                <div id="play-again-text"></div>
+            </div>
+        </div>
+        
+        <!-- Geri sayım sayacı -->
+        <div class="countdown-timer" id="countdown-timer"></div>
+
+        
+
+        <!-- Arkaplan karartma (oyun sonu) -->
+        <div class="dim-overlay" id="dim-overlay"></div>
+
+        <!-- Oyun sonu maskot animasyonu -->
+        <div class="maskot-anim" id="maskot-anim">
+            <img class="end-logo" id="end-logo-left" src="oyunlogosu.png" alt="oyun logosu" />
+            <img id="maskot-anim-img" alt="maskot animasyon" />
+        </div>
+        
+        <!-- Discord binası tıklama alanı -->
+        <div class="discord-click-area" id="discord-click-area"></div>
+        
+        <!-- X binası tıklama alanı -->
+        <div class="x-click-area" id="x-click-area"></div>
+        
+        <!-- Telegram binası tıklama alanı -->
+        <div class="telegram-click-area" id="telegram-click-area"></div>
+        
+        <!-- Sentient binası tıklama alanı -->
+        <div class="sentient-click-area" id="sentient-click-area"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
